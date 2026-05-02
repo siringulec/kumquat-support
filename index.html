@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kumquat – AI Travel Guides Made Easy</title>
+  <meta name="description" content="Kumquat builds rich, day-by-day AI travel guides for any city — real places, three options per slot, season-aware tips, and the practical stuff a thoughtful local would mention." />
+  <link rel="icon" type="image/png" href="icon.png" />
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 0 24px;
+      color: #1c1c1e;
+      line-height: 1.6;
+      background: #fafafa;
+    }
+    .hero {
+      text-align: center;
+      padding: 64px 0 48px;
+    }
+    .hero img.icon {
+      width: 128px;
+      height: 128px;
+      border-radius: 28px;
+      box-shadow: 0 12px 40px rgba(0,0,0,0.10), 0 2px 6px rgba(0,0,0,0.06);
+    }
+    .hero h1 {
+      font-size: 40px;
+      margin: 24px 0 8px;
+      letter-spacing: -0.5px;
+    }
+    .hero .tagline {
+      font-size: 18px;
+      color: #6e6e73;
+      margin: 0 0 28px;
+    }
+    .cta-row {
+      display: flex;
+      gap: 12px;
+      justify-content: center;
+      flex-wrap: wrap;
+      margin-top: 12px;
+    }
+    .cta {
+      display: inline-block;
+      padding: 12px 22px;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 15px;
+      text-decoration: none;
+      transition: opacity 0.15s;
+    }
+    .cta-primary {
+      background: linear-gradient(135deg, #ff9500, #ff6a00);
+      color: white;
+    }
+    .cta-secondary {
+      background: #ffffff;
+      color: #1c1c1e;
+      border: 1px solid #e5e5ea;
+    }
+    .cta:hover { opacity: 0.85; }
+
+    section {
+      padding: 32px 0;
+    }
+    h2 {
+      font-size: 22px;
+      margin: 0 0 16px;
+      letter-spacing: -0.2px;
+    }
+    .features {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+    @media (max-width: 560px) {
+      .features { grid-template-columns: 1fr; }
+      .hero h1 { font-size: 32px; }
+    }
+    .feature {
+      background: #ffffff;
+      border-radius: 16px;
+      padding: 20px;
+      border: 1px solid #e5e5ea;
+    }
+    .feature h3 {
+      margin: 0 0 6px;
+      font-size: 16px;
+    }
+    .feature p {
+      margin: 0;
+      color: #3a3a3c;
+      font-size: 14px;
+      line-height: 1.55;
+    }
+    .feature .emoji {
+      font-size: 24px;
+      margin-bottom: 8px;
+      display: block;
+    }
+
+    .pricing-card {
+      background: #ffffff;
+      border-radius: 16px;
+      padding: 24px;
+      border: 1px solid #e5e5ea;
+    }
+    .pricing-card p { margin: 0 0 8px; }
+    .pricing-card strong { color: #1c1c1e; }
+
+    footer {
+      padding: 48px 0 64px;
+      text-align: center;
+      color: #8e8e93;
+      font-size: 13px;
+      border-top: 1px solid #e5e5ea;
+      margin-top: 32px;
+    }
+    footer a {
+      color: #007aff;
+      text-decoration: none;
+      margin: 0 10px;
+    }
+    footer a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+
+  <header class="hero">
+    <img class="icon" src="icon.png" alt="Kumquat app icon" />
+    <h1>Kumquat</h1>
+    <p class="tagline">AI travel guides made easy.</p>
+    <div class="cta-row">
+      <a class="cta cta-primary" href="#">Download on the App Store</a>
+      <a class="cta cta-secondary" href="support.html">Get support</a>
+    </div>
+  </header>
+
+  <section>
+    <h2>What it does</h2>
+    <p>Tell Kumquat where you're going, when, and what you're into. In seconds it generates a thoughtful day-by-day plan with real, named places — three options for breakfast, lunch, and dinner, plus activities, hidden gems, and the practical stuff a thoughtful local would mention.</p>
+  </section>
+
+  <section>
+    <h2>Features</h2>
+    <div class="features">
+      <div class="feature">
+        <span class="emoji">🗓️</span>
+        <h3>Day-by-day itineraries</h3>
+        <p>Morning, afternoon, and evening slots — paced to match how you actually travel.</p>
+      </div>
+      <div class="feature">
+        <span class="emoji">🍽️</span>
+        <h3>3 options per meal</h3>
+        <p>Pick the one that fits your mood. Real places, addresses, hours, and price tiers.</p>
+      </div>
+      <div class="feature">
+        <span class="emoji">🌦️</span>
+        <h3>Season aware</h3>
+        <p>What's open, what's blooming, what's on — plus a rainy-day backup for every trip.</p>
+      </div>
+      <div class="feature">
+        <span class="emoji">🗺️</span>
+        <h3>Beautiful maps</h3>
+        <p>Every pin on a color-coded day map. Open any place in Apple or Google Maps.</p>
+      </div>
+      <div class="feature">
+        <span class="emoji">🥗</span>
+        <h3>Dietary aware</h3>
+        <p>Vegan, halal, gluten-free, and more — every meal option respects your constraints.</p>
+      </div>
+      <div class="feature">
+        <span class="emoji">✏️</span>
+        <h3>Make it yours</h3>
+        <p>Move places between days. Add your own custom spots. Mark things as visited.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Pricing</h2>
+    <div class="pricing-card">
+      <p><strong>Free</strong> — 2 lifetime guides, up to 3-day trips.</p>
+      <p><strong>Weekly $4.99</strong> — just trying it out.</p>
+      <p><strong>Monthly $13.99</strong> — 3-day free trial, best value. Unlocks unlimited guides, 14-day trips, refine, and Apple/Google Maps export.</p>
+      <p style="font-size: 13px; color: #8e8e93; margin-top: 12px;">Cancel anytime in iOS Settings → Apple ID → Subscriptions.</p>
+    </div>
+  </section>
+
+  <footer>
+    <a href="support.html">Support</a> ·
+    <a href="privacy.html">Privacy Policy</a> ·
+    <a href="mailto:siringulec1@gmail.com">Contact</a>
+    <p style="margin-top: 16px;">© 2026 Şirin Güleç</p>
+  </footer>
+
+</body>
+</html>

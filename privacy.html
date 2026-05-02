@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy – Kumquat</title>
+  <link rel="icon" type="image/png" href="icon.png" />
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 40px 24px;
+      color: #1c1c1e;
+      line-height: 1.7;
+      background: #fafafa;
+    }
+    nav.back { margin-bottom: 24px; }
+    nav.back a {
+      color: #007aff;
+      text-decoration: none;
+      font-size: 14px;
+    }
+    nav.back a:hover { text-decoration: underline; }
+    .header {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 8px;
+    }
+    .header img {
+      width: 56px;
+      height: 56px;
+      border-radius: 14px;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+    }
+    .header h1 {
+      font-size: 28px;
+      margin: 0;
+      letter-spacing: -0.3px;
+    }
+    .updated { color: #8e8e93; font-size: 14px; margin: 0 0 32px; }
+    h2 { font-size: 18px; margin-top: 36px; margin-bottom: 8px; }
+    p, li { font-size: 15px; color: #3a3a3c; }
+    ul { padding-left: 20px; }
+    a { color: #007aff; }
+    .summary {
+      background: #ffffff;
+      border: 1px solid #e5e5ea;
+      border-radius: 12px;
+      padding: 16px 20px;
+      margin: 24px 0;
+    }
+    .summary p { margin: 0; }
+    footer {
+      margin-top: 48px;
+      padding-top: 24px;
+      border-top: 1px solid #e5e5ea;
+      text-align: center;
+      color: #8e8e93;
+      font-size: 13px;
+    }
+    footer a { color: #007aff; text-decoration: none; margin: 0 8px; }
+  </style>
+</head>
+<body>
+
+  <nav class="back">
+    <a href="index.html">← Back to home</a>
+  </nav>
+
+  <div class="header">
+    <img src="icon.png" alt="Kumquat icon" />
+    <h1>Privacy Policy</h1>
+  </div>
+  <p class="updated">Last updated: May 2, 2026</p>
+
+  <p>Kumquat ("we", "our", or "the app") is an iOS application that generates AI-powered travel guides. We are committed to protecting your privacy. This policy explains what data is collected, why, and how it is used.</p>
+
+  <div class="summary">
+    <p><strong>In short:</strong> Kumquat does not collect personal information. Your guides and preferences are stored on your iPhone. The trip prompts you type (city, dates, style) are sent to our backend so we can generate the guide. We use Firebase Analytics for anonymous usage statistics — no name, no email, no precise location, no cross-app tracking.</p>
+  </div>
+
+  <h2>1. Information We Do Not Collect</h2>
+  <p>We do not require you to create an account or provide any personal information to use Kumquat. We do not collect, store, or transmit:</p>
+  <ul>
+    <li>Your name, email address, phone number, or any identifier from your iOS account</li>
+    <li>Your precise or approximate location</li>
+    <li>Your contacts, photos, calendar, or other on-device data</li>
+    <li>Advertising identifiers (IDFA) — we do not request App Tracking Transparency and we do not track you across apps or websites</li>
+    <li>Personal content from your guides beyond what you typed in the request</li>
+  </ul>
+
+  <h2>2. What Is Sent to Our Backend</h2>
+  <p>When you generate a guide, the following data is written to a Firebase Firestore document:</p>
+  <ul>
+    <li>The city you entered</li>
+    <li>Trip dates (if provided)</li>
+    <li>Style, group, pace, and optional wake-up time selections</li>
+    <li>Optional dietary constraints, interests, and free-text notes you provided</li>
+    <li>An anonymous Firebase user ID (assigned by Firebase Anonymous Authentication, not linked to your Apple ID, email, or any personal info)</li>
+  </ul>
+  <p>A Cloud Function then sends this request to Google's Vertex AI to generate the guide content. The result is written back to your document so the app can display it. Documents are scoped to your anonymous user ID — no other user can read them. Documents may be retained for up to 24 hours for delivery reliability and are then automatically deleted.</p>
+
+  <h2>3. Place Enrichment</h2>
+  <p>To enrich each recommended place with photos, ratings, and reviews, the app sends the place name and address (no personal data) to a backend Cloud Function that queries Google Places. Photos are proxied through our Firebase Storage so your device never contacts Google directly. Place data is cached server-side for up to 30 days to reduce repeated lookups.</p>
+
+  <h2>4. How We Use Information</h2>
+  <ul>
+    <li>To generate your travel guide and enrich each place with publicly available information</li>
+    <li>To monitor app performance and understand which features matter</li>
+    <li>To verify active subscriptions and unlock premium features</li>
+  </ul>
+
+  <h2>5. Third-Party Services</h2>
+  <p>Kumquat uses the following third-party services:</p>
+  <ul>
+    <li><strong>Firebase Authentication, Firestore, Cloud Functions, Storage, Analytics</strong> (Google LLC) — backend infrastructure and anonymous usage analytics. See <a href="https://firebase.google.com/support/privacy" target="_blank">Firebase Privacy Policy</a>.</li>
+    <li><strong>Google Vertex AI / Gemini</strong> — generates the guide content from your trip prompt. See <a href="https://cloud.google.com/terms/cloud-privacy-notice" target="_blank">Google Cloud Privacy Notice</a>.</li>
+    <li><strong>Google Places API</strong> — provides photos, ratings, and reviews for recommended places. See <a href="https://policies.google.com/privacy" target="_blank">Google Privacy Policy</a>.</li>
+    <li><strong>Apple StoreKit</strong> — in-app subscription processing. We do not receive or store your payment details. See <a href="https://www.apple.com/legal/privacy/data/en/app-store/" target="_blank">App Store Privacy</a>.</li>
+    <li><strong>Apple MapKit</strong> — in-app maps and place suggestions. Map tiles are loaded directly from Apple. See <a href="https://www.apple.com/legal/privacy/" target="_blank">Apple Privacy Policy</a>.</li>
+  </ul>
+
+  <h2>6. Anonymous Usage Analytics</h2>
+  <p>We use Firebase Analytics to collect anonymous, aggregated usage statistics so we can understand which features matter and where the app falls short. This includes:</p>
+  <ul>
+    <li>App launches, foreground/background events, app version, OS version, device model, country (from IP), preferred language</li>
+    <li>Custom events: when you complete onboarding, generate or receive a guide, hit the paywall, start or complete a subscription</li>
+    <li>Per-event parameters such as city name, trip duration, paywall trigger, and product ID — but no name, no email, no IDFA, no location</li>
+  </ul>
+  <p>Firebase Analytics may set an anonymous app-instance identifier (IDFV-derived) that is scoped to this app only and is not used for cross-app tracking. Per Apple's App Tracking Transparency definitions, this is not "tracking" and we do not show the ATT prompt.</p>
+  <p>You can opt out of analytics by disabling it in iOS Settings → Privacy &amp; Security → Analytics &amp; Improvements → Share With App Developers.</p>
+
+  <h2>7. On-Device Storage</h2>
+  <p>Generated guides, pin selections, visited markers, custom places you add, and onboarding preferences are stored on your device using SwiftData and UserDefaults. They never leave the device unless you explicitly share a guide using iOS share sheets.</p>
+
+  <h2>8. Data Sharing</h2>
+  <p>We do not sell, trade, or share your personal information with third parties, except as described above (Firebase, Google Cloud, Apple) and as required by law.</p>
+
+  <h2>9. Data Retention</h2>
+  <p>Firebase Analytics data is retained for 14 months by default. Pending guide generation requests are deleted within 24 hours. Place enrichment cache entries expire after 30 days. You can request deletion by contacting us.</p>
+
+  <h2>10. Children's Privacy</h2>
+  <p>Kumquat is not directed at children under 13. We do not knowingly collect personal information from children.</p>
+
+  <h2>11. Your Rights</h2>
+  <p>Depending on your location, you may have rights to access, correct, or delete data associated with your device. To make a request, contact us at the address below.</p>
+
+  <h2>12. Changes to This Policy</h2>
+  <p>We may update this privacy policy from time to time. Changes will be reflected by updating the "Last updated" date above. Continued use of the app after changes constitutes acceptance of the updated policy.</p>
+
+  <h2>13. Contact</h2>
+  <p>If you have any questions about this privacy policy, you can reach us at:<br/>
+  <a href="mailto:siringulec1@gmail.com">siringulec1@gmail.com</a></p>
+
+  <footer>
+    <a href="index.html">Home</a> ·
+    <a href="support.html">Support</a> ·
+    <a href="mailto:siringulec1@gmail.com">Contact</a>
+    <p style="margin-top: 16px;">© 2026 Şirin Güleç</p>
+  </footer>
+
+</body>
+</html>
