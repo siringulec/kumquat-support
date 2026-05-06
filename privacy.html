@@ -74,7 +74,7 @@
     <img src="icon.png" alt="Kumquat icon" />
     <h1>Privacy Policy</h1>
   </div>
-  <p class="updated">Last updated: May 2, 2026</p>
+  <p class="updated">Last updated: May 5, 2026</p>
 
   <p>Kumquat ("we", "our", or "the app") is an iOS application that generates AI-powered travel guides. We are committed to protecting your privacy. This policy explains what data is collected, why, and how it is used.</p>
 
@@ -100,6 +100,7 @@
     <li>Style, group, pace, and optional wake-up time selections</li>
     <li>Optional dietary constraints, interests, and free-text notes you provided</li>
     <li>An anonymous Firebase user ID (assigned by Firebase Anonymous Authentication, not linked to your Apple ID, email, or any personal info)</li>
+    <li>If you have an active subscription: an Apple-signed StoreKit transaction (JWS) so our backend can verify premium status. This contains the subscription product ID, transaction ID, and purchase/expiration dates — no payment details, no Apple ID, no name. The token is verified against Apple's root certificate on each request and is not stored on our side.</li>
   </ul>
   <p>A Cloud Function then sends this request to Google's Vertex AI to generate the guide content. The result is written back to your document so the app can display it. Documents are scoped to your anonymous user ID — no other user can read them. Documents may be retained for up to 24 hours for delivery reliability and are then automatically deleted.</p>
 
@@ -119,7 +120,7 @@
     <li><strong>Firebase Authentication, Firestore, Cloud Functions, Storage, Analytics</strong> (Google LLC) — backend infrastructure and anonymous usage analytics. See <a href="https://firebase.google.com/support/privacy" target="_blank">Firebase Privacy Policy</a>.</li>
     <li><strong>Google Vertex AI / Gemini</strong> — generates the guide content from your trip prompt. See <a href="https://cloud.google.com/terms/cloud-privacy-notice" target="_blank">Google Cloud Privacy Notice</a>.</li>
     <li><strong>Google Places API</strong> — provides photos, ratings, and reviews for recommended places. See <a href="https://policies.google.com/privacy" target="_blank">Google Privacy Policy</a>.</li>
-    <li><strong>Apple StoreKit</strong> — in-app subscription processing. We do not receive or store your payment details. See <a href="https://www.apple.com/legal/privacy/data/en/app-store/" target="_blank">App Store Privacy</a>.</li>
+    <li><strong>Apple StoreKit</strong> — in-app subscription processing. Apple signs each transaction; we receive only the signed transaction object (product ID, transaction ID, purchase/expiration dates) so our backend can verify your subscription. We do not receive or store your payment details, Apple ID, or name. See <a href="https://www.apple.com/legal/privacy/data/en/app-store/" target="_blank">App Store Privacy</a>.</li>
     <li><strong>Apple MapKit</strong> — in-app maps and place suggestions. Map tiles are loaded directly from Apple. See <a href="https://www.apple.com/legal/privacy/" target="_blank">Apple Privacy Policy</a>.</li>
   </ul>
 
